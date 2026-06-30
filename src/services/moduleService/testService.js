@@ -1,16 +1,22 @@
-import {
+// import {
+//   createComman,
+//   getComman,
+//   updateComman,
+//  deleteComman,
+// } from "../commanService";
+
+import { 
   createComman,
   getComman,
   updateComman,
-  deleteComman,
-} from "../commanService";
-
-import { API_CONFIG } from "../../config";
+// deleteComman
+ } from "../comman/commanService"
+//import { API_CONFIG } from "../../config";
 import * as API from '../../constants/endpoints'
 
 
-export const AdminService = {
- getRoleNames: () => getComman(API.ROLE.GET_ALL_ROLE),
+export const ContactService = {
+  getRoleNames: () => getComman(API.ROLE.GET_ALL_ROLE),
 
 //  getUserById: (id) => getComman(`${USER_URL}/${id}`),
 
